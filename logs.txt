@@ -1,0 +1,37 @@
+file
+link
+logs.txt
+/home/ubuntu
+ubuntu
+Linux ip-172-31-26-217 6.14.0-1018-aws #18~24.04.1-Ubuntu SMP Mon Nov 24 19:46:27 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        6.8G  2.1G  4.7G  31% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  888K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.6K  120K   3% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+8.0K	./.ssh
+4.0K	./.cache
+36K	.
+Hello World
+total 4
+-rw-rw-r-- 1 ubuntu ubuntu   0 Jan 28 16:09 file
+lrwxrwxrwx 1 ubuntu ubuntu   4 Jan 28 06:53 link -> file
+-rw-r--r-- 1 ubuntu ubuntu 650 Jan 28 16:12 logs.txt
+file
+file
+PING google.com (142.250.190.78) 56(84) bytes of data.
+64 bytes from ord37s34-in-f14.1e100.net (142.250.190.78): icmp_seq=1 ttl=116 time=7.87 ms
+64 bytes from ord37s34-in-f14.1e100.net (142.250.190.78): icmp_seq=2 ttl=116 time=7.88 ms
+64 bytes from ord37s34-in-f14.1e100.net (142.250.190.78): icmp_seq=3 ttl=116 time=7.88 ms
+
+--- google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 7.866/7.875/7.884/0.007 ms
+Wed Jan 28 16:15:03 UTC 2026
+    PID TTY          TIME CMD
+   9959 pts/0    00:00:00 bash
+   9993 pts/0    00:00:00 ps
